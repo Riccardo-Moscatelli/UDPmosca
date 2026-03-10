@@ -41,6 +41,7 @@ public class ClientUDP {
 
                 if (messaggio.equalsIgnoreCase("esci")) break;
 
+
                 byte[] riceviBuffer = new byte[1024];
                 DatagramPacket pacchettoRicevuto = new DatagramPacket(riceviBuffer, riceviBuffer.length);
                 socket.receive(pacchettoRicevuto);
