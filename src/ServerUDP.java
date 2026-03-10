@@ -36,7 +36,6 @@ public class ServerUDP {
                     break;
                 }
 
-
                 System.out.println("CLIENT: " + messaggio);
 
                 System.out.print("SERVER scrivi: ");
